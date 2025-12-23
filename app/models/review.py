@@ -1,0 +1,1 @@
+# Placeholder for Review model (e.g. for Shops or generic reviews)
